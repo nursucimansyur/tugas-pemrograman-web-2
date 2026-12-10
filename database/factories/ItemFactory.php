@@ -20,7 +20,7 @@ class ItemFactory extends Factory
             'Buku Tulis', 'Pulpen Hitam', 'Penggaris Besi', 'Stapler', 'Gunting Kertas'
         ]);
 
-        $keterangan = $faker->randomElement([
+        $keterangan = $faker->randomElement([                                    cc
             'Baru', 'Bekas', 'Ukuran Besar', 'Ukuran Kecil', 'Warna Hitam',
             'Warna Putih', 'Warna Biru', 'Seri Standar', 'Premium', 'Cadangan'
         ]);
